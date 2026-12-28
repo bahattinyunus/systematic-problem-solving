@@ -1,5 +1,8 @@
 # Sistematik Problem Çözme (`sistematik-problem-cozme`)
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ![Sistematik Problem Çözme Kapak Görseli](gorseller/hero-sistematik-problem-cozme.jpg)
 
 [![Doğrulama ve Testler](https://github.com/bahattinyunus/sistematik-problem-cozme/actions/workflows/ci.yml/badge.svg)](https://github.com/bahattinyunus/sistematik-problem-cozme/actions/workflows/ci.yml)
